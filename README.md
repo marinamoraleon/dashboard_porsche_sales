@@ -5,6 +5,10 @@ Dashboard interativo desenvolvido para análise de vendas de veículos Porsche, 
 🔗 **Acesse o dashboard online:**
 https://marinamoraleon.github.io/dashboard_porsche_sales/
 
+## 🖥️ Preview do Dashboard
+
+![Preview do Porsche Sales Dashboard](assets/dashboard-preview.png)
+
 ## 📊 Sobre o projeto
 
 O projeto transforma dados de vendas em informações visuais de fácil interpretação, permitindo analisar padrões, comparar resultados e obter insights comerciais.
